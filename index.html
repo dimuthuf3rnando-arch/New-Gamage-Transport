@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="New Gamage Transport — Professional container logistics across Sri Lanka.">
+<title>New Gamage Transport | Container Logistics Sri Lanka</title>
+
+<!-- Google Fonts: Classic Enterprise -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Material Symbols Outlined -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=block">
+
+<style>
+/* ══════════════════════════════════════════════
+   DESIGN SYSTEM — Classic Enterprise Light
+   Reference: Cohere.com enterprise aesthetic
+   ══════════════════════════════════════════════ */
+:root {
+  --bg:        #FAFAF7;
+  --bg2:       #F4F3EE;
+  --bg3:       #ECEAE1;
+  --bg-dark:   #111820;
+  --bg-dark2:  #1A2232;
+  --text:      #111820;
+  --text2:     #4B4B4B;
+  --text3:     #8C8C8C;
+  --text-inv:  #FAFAF7;
+  --coral:     #C84730;
+  --coral-h:   #A83825;
+  --coral-bg:  rgba(200,71,48,0.07);
+  --navy:      #1C3054;
+  --border:    rgba(17,24,32,0.09);
+  --border2:   rgba(17,24,32,0.16);
+  --shadow-sm: 0 2px 8px rgba(17,24,32,0.07);
+  --shadow-md: 0 8px 24px rgba(17,24,32,0.1);
+  --shadow-lg: 0 20px 52px rgba(17,24,32,0.12);
+  --shadow-xl: 0 40px 80px rgba(17,24,32,0.13);
+  --serif:     'Cormorant Garamond', Georgia, serif;
+  --sans:      'DM Sans', system-ui, sans-serif;
+  --mono:      'DM Mono', 'Courier New', monospace;
+  --r:         8px;
+  --r2:        14px;
+  --r3:        100px;
+  --ease:      cubic-bezier(0.4,0,0.2,1);
+  --trans:     all 0.28s cubic-bezier(0.4,0,0.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.7;-webkit-font-smoothing:antialiased;min-height:100vh;}
+img{max-width:100%;display:block;object-fit:cover;}
+a{color:inherit;text-decoration:none;}
+button{font-family:var(--sans);cursor:pointer;border:none;background:none;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:var(--bg2);}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px;}
+::-webkit-scrollbar-thumb:hover{background:var(--coral);}
+
+/* Material Symbols */
+.ms{font-family:'Material Symbols Outlined';font-weight:normal;font-style:normal;display:inline-flex;align-items:center;justify-content:center;line-height:1;letter-spacing:normal;text-transform:none;white-space:nowrap;word-wrap:normal;direction:ltr;font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24;vertical-align:middle;user-select:none;font-size:1.25rem;}
+.ms-fill{font-variation-settings:'FILL' 1,'wght' 400,'GRAD' 0,'opsz' 24;}
+.ms-sm{font-size:1rem;}
+.ms-lg{font-size:1.6rem;}
+.ms-xl{font-size:2.4rem;}
+
+/* Layout */
+.container{max-width:1160px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem);}
+.section{padding:clamp(4rem,8vw,7rem) 0;}
+
+/* Typography */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.12;color:var(--text);}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:0.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--coral);border:1px solid rgba(200,71,48,0.25);padding:5px 14px;border-radius:var(--r3);margin-bottom:0.9rem;}
+.eyebrow::before{content:'';width:5px;height:5px;background:var(--coral);border-radius:50%;flex-shrink:0;}
+.sec-head{text-align:center;margin-bottom:clamp(2.5rem,5vw,4rem);}
+.sec-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:0.6rem;}
+.sec-head p{color:var(--text2);max-width:540px;margin:0 auto;font-size:0.97rem;}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:7px;padding:12px 26px;border-radius:var(--r3);font-size:0.89rem;font-weight:600;transition:var(--trans);cursor:pointer;white-space:nowrap;font-family:var(--sans);border:none;line-height:1;}
+.btn-primary{background:var(--coral);color:#fff;box-shadow:0 3px 14px rgba(200,71,48,0.28);}
+.btn-primary:hover{background:var(--coral-h);transform:translateY(-1px);box-shadow:0 6px 22px rgba(200,71,48,0.38);}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 3px 14px rgba(28,48,84,0.25);}
+.btn-navy:hover{background:#142240;transform:translateY(-1px);}
+.btn-outline{background:transparent;border:1.5px solid var(--border2);color:var(--text2);}
+.btn-outline:hover{border-color:var(--coral);color:var(--coral);background:var(--coral-bg);}
+.btn-ghost{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.22);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,0.2);}
+.btn-wa{background:#25D366;color:#fff;box-shadow:0 3px 14px rgba(37,211,102,0.25);}
+.btn-wa:hover{background:#1da753;transform:translateY(-1px);}
+.btn-full{width:100%;justify-content:center;}
+
+/* ══════════════════
+   LOGIN
+══════════════════ */
+#login-screen{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;align-items:center;justify-content:center;transition:opacity 0.45s var(--ease);}
+#login-screen.out{opacity:0;pointer-events:none;}
+.lgn-dots{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,var(--border) 1.2px,transparent 1.2px);background-size:28px 28px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 30%,transparent 100%);}
+.lgn-glow1{position:absolute;width:500px;height:500px;background:radial-gradient(ellipse,rgba(200,71,48,0.09),transparent 70%);top:-150px;right:-120px;pointer-events:none;}
+.lgn-glow2{position:absolute;width:380px;height:380px;background:radial-gradient(ellipse,rgba(28,48,84,0.07),transparent 70%);bottom:-100px;left:-80px;pointer-events:none;}
+
+.lgn-card{position:relative;z-index:1;background:#fff;border:1px solid var(--border2);border-radius:18px;padding:clamp(1.75rem,5vw,2.75rem);width:100%;max-width:420px;box-shadow:var(--shadow-xl);animation:rise .55s cubic-bezier(0.22,1,0.36,1) both;}
+@keyframes rise{from{opacity:0;transform:translateY(26px);}to{opacity:1;transform:translateY(0);}}
+
+.lgn-brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.2rem;color:var(--text);justify-content:center;margin-bottom:2rem;}
+.lgn-brand .ms{font-size:1.6rem;color:var(--coral);}
+.lgn-brand em{color:var(--coral);font-style:normal;}
+.lgn-title{font-family:var(--serif);font-size:1.65rem;color:var(--text);margin-bottom:0.2rem;}
+.lgn-sub{font-size:0.8rem;color:var(--text3);margin-bottom:1.75rem;font-family:var(--mono);}
+.lgn-sep{height:1px;background:var(--border);margin:1.5rem 0;}
+
+.flbl{display:block;font-family:var(--mono);font-size:0.66rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--text3);margin-bottom:6px;}
+.fwrap{position:relative;margin-bottom:1.1rem;}
+.finput{width:100%;padding:12px 44px 12px 14px;background:var(--bg);border:1.5px solid var(--border2);border-radius:var(--r);color:var(--text);font-family:var(--sans);font-size:0.94rem;transition:var(--trans);}
+.finput:focus{outline:none;border-color:var(--coral);background:#fff;box-shadow:0 0 0 4px rgba(200,71,48,0.09);}
+.finput::placeholder{color:var(--text3);}
+select.finput{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238C8C8C' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:1em;padding-right:36px;}
+.ficon{position:absolute;right:13px;top:50%;transform:translateY(-50%);color:var(--text3);cursor:pointer;transition:var(--trans);}
+.ficon:hover{color:var(--coral);}
+.lgn-err{display:none;align-items:center;gap:8px;background:rgba(200,71,48,0.07);border:1px solid rgba(200,71,48,0.22);color:var(--coral);padding:10px 14px;border-radius:var(--r);font-size:0.83rem;margin-bottom:1rem;font-family:var(--mono);}
+.lgn-err.show{display:flex;}
+.fgroup{margin-bottom:1.1rem;}
+.frow{display:flex;gap:1rem;}
+.frow .fgroup{flex:1;min-width:0;}
+
+/* ══════════════════
+   APP
+══════════════════ */
+#app{display:none;}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:900;background:rgba(250,250,247,0.93);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:box-shadow 0.3s var(--ease);}
+.navbar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem;}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--text);cursor:pointer;flex-shrink:0;}
+.brand .ms{color:var(--coral);font-size:1.5rem;}
+.brand em{color:var(--coral);font-style:normal;}
+nav{flex:1;display:flex;justify-content:center;}
+.nav-list{display:flex;align-items:center;gap:2px;list-style:none;}
+.nav-list a{color:var(--text2);font-size:0.875rem;font-weight:500;padding:7px 13px;border-radius:var(--r);transition:var(--trans);cursor:pointer;display:block;border:1px solid transparent;}
+.nav-list a:hover{color:var(--text);background:var(--bg2);}
+.nav-list a.active{color:var(--text);background:var(--bg2);border-color:var(--border);}
+.nav-list a.nav-cta{background:var(--coral);color:#fff;border-color:var(--coral);box-shadow:0 2px 10px rgba(200,71,48,0.22);}
+.nav-list a.nav-cta:hover{background:var(--coral-h);}
+
+.hdr-end{display:flex;align-items:center;gap:0.6rem;flex-shrink:0;}
+.user-pill{display:flex;align-items:center;gap:6px;background:var(--bg2);border:1px solid var(--border);border-radius:var(--r3);padding:6px 12px;font-size:0.78rem;color:var(--text2);}
+.user-pill .ms{font-size:1rem;color:var(--coral);}
+.btn-logout{display:flex;align-items:center;gap:4px;background:none;border:1px solid var(--border);color:var(--text3);padding:6px 11px;border-radius:var(--r);font-size:0.78rem;transition:var(--trans);}
+.btn-logout:hover{border-color:rgba(200,71,48,0.4);color:var(--coral);}
+.burger{display:none;align-items:center;justify-content:center;background:none;border:1px solid var(--border);color:var(--text);padding:7px 9px;border-radius:var(--r);transition:var(--trans);}
+.burger:hover{border-color:var(--coral);color:var(--coral);}
+
+/* Mobile drawer */
+.drawer{display:none;position:fixed;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:1rem 1.25rem 1.5rem;z-index:899;flex-direction:column;gap:3px;box-shadow:var(--shadow-md);}
+.drawer.open{display:flex;}
+.drawer a{color:var(--text2);font-size:0.9rem;font-weight:500;padding:10px 12px;border-radius:var(--r);cursor:pointer;transition:var(--trans);display:flex;align-items:center;gap:8px;border:1px solid transparent;}
+.drawer a:hover{background:var(--bg2);color:var(--text);}
+.drawer a.active{background:var(--bg2);border-color:var(--border);}
+.drawer a.d-cta{background:var(--coral);color:#fff;border-color:var(--coral);margin-top:0.4rem;}
+.drawer-foot{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-top:1px solid var(--border);margin-top:0.4rem;}
+.drawer-who{display:flex;align-items:center;gap:6px;font-size:0.82rem;color:var(--text2);}
+.drawer-who .ms{color:var(--coral);font-size:1rem;}
+.d-logout{display:flex;align-items:center;gap:4px;background:none;border:1px solid var(--border);color:var(--text3);padding:5px 10px;border-radius:var(--r);font-size:0.76rem;transition:var(--trans);}
+.d-logout:hover{color:var(--coral);border-color:rgba(200,71,48,0.4);}
+
+/* Pages */
+.page{display:none;padding-top:68px;}
+.page.active{display:block;}
+
+/* Page Banner */
+.page-banner{background:var(--bg-dark);padding:clamp(3.5rem,8vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);text-align:center;position:relative;overflow:hidden;}
+.page-banner::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,0.035) 1px,transparent 1px);background-size:28px 28px;}
+.page-banner .eyebrow{color:rgba(200,71,48,0.9);border-color:rgba(200,71,48,0.3);position:relative;}
+.page-banner h1{font-family:var(--serif);font-size:clamp(2rem,5vw,3.4rem);color:var(--text-inv);position:relative;margin-bottom:0.6rem;}
+.page-banner p{color:rgba(250,250,247,0.5);position:relative;font-size:1rem;}
+
+/* ══════════════════
+   HERO
+══════════════════ */
+.hero{background:var(--bg-dark);min-height:calc(100svh - 68px);display:flex;align-items:center;position:relative;overflow:hidden;padding:clamp(3rem,6vw,5rem) 0 clamp(4rem,8vw,7rem);}
+.hero-dots{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(255,255,255,0.035) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse 60% 80% at 55% 50%,transparent 35%,#000 100%);}
+.hero-orb{position:absolute;pointer-events:none;border-radius:50%;}
+.hero-orb1{width:700px;height:700px;background:radial-gradient(ellipse,rgba(200,71,48,0.13),transparent 68%);top:-220px;right:-220px;}
+.hero-orb2{width:500px;height:500px;background:radial-gradient(ellipse,rgba(28,48,84,0.18),transparent 68%);bottom:-150px;left:-100px;}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center;position:relative;z-index:1;}
+.hero-kicker{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:0.67rem;letter-spacing:2px;text-transform:uppercase;color:rgba(200,71,48,0.85);border:1px solid rgba(200,71,48,0.28);background:rgba(200,71,48,0.06);padding:6px 14px;border-radius:var(--r3);margin-bottom:1.5rem;}
+.hero-kicker .dot{width:5px;height:5px;background:var(--coral);border-radius:50%;animation:blink 1.8s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.25;}}
+.hero h1{font-family:var(--serif);font-size:clamp(2.4rem,5vw,4.2rem);color:var(--text-inv);line-height:1.07;margin-bottom:1.4rem;}
+.hero h1 em{color:var(--coral);font-style:normal;}
+.hero-sub{color:rgba(250,250,247,0.52);font-size:clamp(0.95rem,2vw,1.06rem);line-height:1.8;margin-bottom:2.5rem;max-width:480px;}
+.hero-actions{display:flex;gap:0.75rem;flex-wrap:wrap;}
+/* Visual */
+.hero-visual{position:relative;}
+.hero-frame{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);box-shadow:0 40px 80px rgba(0,0,0,0.5);aspect-ratio:4/3;}
+.hero-frame img{width:100%;height:100%;object-fit:cover;}
+.hfloat{position:absolute;border-radius:12px;padding:1rem 1.25rem;box-shadow:0 14px 36px rgba(0,0,0,0.22);}
+.hf1{background:#fff;bottom:-18px;left:-20px;display:flex;align-items:center;gap:12px;animation:bob 4s ease-in-out infinite;}
+.hf2{background:var(--coral);top:-14px;right:-14px;animation:bob 4s 1.4s ease-in-out infinite;}
+@keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(-9px);}}
+.hfi{width:40px;height:40px;background:var(--coral-bg);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--coral);flex-shrink:0;}
+.hf1 strong{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--text);display:block;line-height:1;}
+.hf1 small{font-family:var(--mono);font-size:0.63rem;color:var(--text3);}
+.hf2 strong{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:#fff;display:block;line-height:1;}
+.hf2 small{font-family:var(--mono);font-size:0.62rem;color:rgba(255,255,255,0.7);}
+
+/* Trust Strip */
+.trust{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:0.85rem 0;}
+.trust-row{display:flex;align-items:center;justify-content:center;gap:clamp(0.75rem,3vw,2.25rem);flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:0.68rem;letter-spacing:0.5px;color:var(--text3);white-space:nowrap;}
+.trust-item .ms{color:var(--coral);font-size:1rem;}
+
+/* Stats */
+.stats-wrap{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm);}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);}
+.stat-cell{padding:clamp(1.75rem,4vw,2.75rem) 1.5rem;text-align:center;position:relative;transition:background 0.2s;}
+.stat-cell:not(:last-child)::after{content:'';position:absolute;right:0;top:20%;bottom:20%;width:1px;background:var(--border);}
+.stat-cell:hover{background:var(--bg);}
+.stat-tag{font-family:var(--mono);font-size:0.63rem;letter-spacing:2px;text-transform:uppercase;color:var(--text3);display:block;margin-bottom:0.6rem;}
+.stat-num{font-family:var(--serif);font-size:clamp(2.4rem,5vw,3.4rem);font-weight:700;color:var(--coral);display:block;line-height:1;}
+.stat-sub{font-size:0.8rem;color:var(--text3);display:block;margin-top:0.35rem;}
+
+/* Service Cards */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.25rem;}
+.svc-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:clamp(1.5rem,3vw,2.25rem);transition:var(--trans);position:relative;overflow:hidden;}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform 0.32s var(--ease);}
+.svc-card:hover{border-color:rgba(200,71,48,0.2);box-shadow:var(--shadow-md);transform:translateY(-4px);}
+.svc-card:hover::before{transform:scaleX(1);}
+.svc-icon{width:52px;height:52px;background:var(--coral-bg);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;transition:var(--trans);}
+.svc-icon .ms{font-size:1.5rem;color:var(--coral);}
+.svc-card:hover .svc-icon{background:var(--coral);}
+.svc-card:hover .svc-icon .ms{color:#fff;}
+.svc-card h3{font-family:var(--serif);font-size:1.15rem;color:var(--text);margin-bottom:0.6rem;font-weight:600;}
+.svc-card p{color:var(--text2);font-size:0.88rem;line-height:1.75;}
+
+/* Two col */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,6vw,5rem);align-items:center;}
+.img-wrap{border-radius:16px;overflow:hidden;position:relative;box-shadow:var(--shadow-lg);aspect-ratio:4/3;}
+.img-wrap img{width:100%;height:100%;}
+.img-badge{position:absolute;bottom:1.75rem;right:-1.25rem;background:var(--coral);border-radius:12px;padding:1rem 1.4rem;text-align:center;box-shadow:0 10px 28px rgba(200,71,48,0.4);}
+.img-badge strong{font-family:var(--serif);font-size:2rem;font-weight:700;color:#fff;display:block;line-height:1;}
+.img-badge small{font-family:var(--mono);font-size:0.6rem;color:rgba(255,255,255,0.76);}
+.checklist{list-style:none;margin:1.5rem 0;}
+.checklist li{display:flex;gap:12px;align-items:flex-start;padding:0.65rem 0;border-bottom:1px solid var(--border);font-size:0.92rem;color:var(--text);}
+.checklist li:last-child{border:none;}
+.checklist li .ms{color:var(--coral);font-size:1.15rem;flex-shrink:0;margin-top:2px;}
+.rich-text{color:var(--text2);font-size:0.93rem;line-height:1.8;margin-bottom:1rem;}
+.quote-block{background:var(--bg2);border-left:3px solid var(--coral);padding:1rem 1.25rem;border-radius:0 var(--r) var(--r) 0;margin-bottom:1.5rem;}
+.quote-block p{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--text);margin:0;line-height:1.7;}
+
+/* CTA Dark */
+.cta-dark{background:var(--bg-dark);position:relative;overflow:hidden;padding:clamp(4rem,8vw,7rem) 0;}
+.cta-dark::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:26px 26px;}
+.cta-glow{position:absolute;width:600px;height:600px;background:radial-gradient(ellipse,rgba(200,71,48,0.12),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;}
+.cta-inner{text-align:center;position:relative;z-index:1;}
+.cta-inner h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);color:var(--text-inv);margin-bottom:0.9rem;}
+.cta-inner p{color:rgba(250,250,247,0.48);font-size:1rem;margin-bottom:2.25rem;}
+.cta-btns{display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;}
+
+/* Contact links */
+.clink-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.clink{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.1rem;transition:var(--trans);}
+.clink:hover{border-color:rgba(200,71,48,0.3);box-shadow:var(--shadow-sm);transform:translateY(-3px);}
+.clink-ico{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0;}
+.clink-lbl{font-family:var(--mono);font-size:0.61rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--text3);display:block;margin-bottom:2px;}
+.clink-val{font-size:0.9rem;font-weight:600;color:var(--text);display:block;}
+.bg-coral{background:var(--coral);}.bg-wa{background:#25D366;}.bg-fb{background:#1877F2;}.bg-map{background:#EB4034;}
+
+/* Booking form */
+.booking-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:clamp(1.75rem,5vw,3rem);max-width:840px;margin:0 auto;box-shadow:var(--shadow-md);}
+.fsec-lbl{font-family:var(--mono);font-size:0.64rem;letter-spacing:2px;text-transform:uppercase;color:var(--text3);padding-bottom:0.6rem;border-bottom:1px solid var(--border);margin-bottom:1.5rem;margin-top:2.25rem;}
+.fsec-lbl:first-child{margin-top:0;}
+.radio-set{display:flex;gap:0.75rem;flex-wrap:wrap;}
+.radio-opt{display:flex;align-items:center;gap:8px;padding:10px 16px;background:var(--bg);border:1.5px solid var(--border);border-radius:var(--r);cursor:pointer;font-size:0.88rem;transition:var(--trans);flex:1;min-width:180px;}
+.radio-opt:has(input:checked){border-color:var(--coral);background:var(--coral-bg);color:var(--coral);}
+.radio-opt input{accent-color:var(--coral);}
+#pay-block{display:none;margin-top:1.1rem;padding-top:1.5rem;border-top:1px solid var(--border);}
+
+/* Confirmation */
+.conf-card{max-width:600px;margin:3rem auto;text-align:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:clamp(2rem,5vw,3rem);box-shadow:var(--shadow-md);}
+.conf-ico{display:block;font-size:3.5rem;color:#16a34a;margin-bottom:1.5rem;}
+.conf-card h1{font-family:var(--serif);font-size:1.8rem;margin-bottom:0.75rem;}
+.conf-card p{color:var(--text2);font-size:0.92rem;margin-bottom:2rem;line-height:1.8;}
+.conf-detail{text-align:left;background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem;margin-bottom:2rem;}
+.conf-detail p{font-family:var(--mono);font-size:0.8rem;color:var(--text2);margin-bottom:0.4rem;}
+.conf-detail span{color:var(--coral);}
+
+/* Payment */
+.pay-card{max-width:520px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:16px;padding:clamp(1.75rem,5vw,2.75rem);box-shadow:var(--shadow-md);}
+.pay-card h2{font-family:var(--serif);font-size:1.65rem;margin-bottom:1.75rem;text-align:center;}
+.pay-summary{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem;margin-bottom:2rem;}
+.pay-summary p{font-family:var(--mono);font-size:0.79rem;color:var(--text2);margin-bottom:0.35rem;}
+.pay-total{font-family:var(--serif);font-size:1.15rem;color:var(--coral);margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--border);display:flex;align-items:center;gap:6px;}
+
+/* Footer */
+footer{background:var(--bg-dark);border-top:1px solid rgba(255,255,255,0.05);padding:clamp(3rem,7vw,5.5rem) 0 0;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1.5fr;gap:clamp(2rem,5vw,4rem);padding-bottom:clamp(2.5rem,5vw,4rem);border-bottom:1px solid rgba(255,255,255,0.06);}
+.footer-brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:1.1rem;color:var(--text-inv);cursor:pointer;margin-bottom:1rem;}
+.footer-brand .ms{color:var(--coral);font-size:1.4rem;}
+.footer-brand em{color:var(--coral);font-style:normal;}
+.foot-desc{font-size:0.84rem;color:rgba(250,250,247,0.35);line-height:1.8;margin-bottom:1.5rem;}
+.foot-socials{display:flex;gap:8px;}
+.foot-socials a{width:36px;height:36px;border-radius:9px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.35);transition:var(--trans);font-style:normal;font-size:0.85rem;font-weight:600;}
+.foot-socials a:hover{background:var(--coral);color:#fff;border-color:var(--coral);}
+.foot-col-ttl{font-family:var(--mono);font-size:0.62rem;letter-spacing:2px;text-transform:uppercase;color:rgba(250,250,247,0.28);margin-bottom:1.25rem;}
+.foot-links{list-style:none;}
+.foot-links li{margin-bottom:0.6rem;}
+.foot-links a{color:rgba(250,250,247,0.38);font-size:0.85rem;cursor:pointer;transition:var(--trans);display:inline-flex;align-items:center;gap:5px;}
+.foot-links a::before{content:'›';color:var(--coral);}
+.foot-links a:hover{color:var(--coral);padding-left:3px;}
+.foot-contacts{list-style:none;}
+.foot-contacts li{display:flex;align-items:flex-start;gap:10px;margin-bottom:0.8rem;font-size:0.84rem;color:rgba(250,250,247,0.38);}
+.foot-contacts li .ms{color:var(--coral);font-size:1rem;flex-shrink:0;margin-top:2px;}
+.foot-contacts a{color:rgba(250,250,247,0.38);transition:var(--trans);}
+.foot-contacts a:hover{color:var(--coral);}
+.copyright{padding:1.25rem 0;text-align:center;}
+.copyright p{font-family:var(--mono);font-size:0.67rem;color:rgba(250,250,247,0.18);letter-spacing:1px;}
+
+/* Animations */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 0.55s var(--ease),transform 0.55s var(--ease);}
+.reveal.visible{opacity:1;transform:none;}
+
+/* ═════════════════════════════════
+   RESPONSIVE
+═════════════════════════════════ */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{display:none;}
+  .hero h1{font-size:clamp(2rem,6vw,3.2rem);}
+  .hero-sub{max-width:100%;}
+  .two-col{grid-template-columns:1fr;gap:2.5rem;}
+  .img-badge{right:1rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem;}
+  .stats-grid{grid-template-columns:1fr 1fr 1fr;}
+}
+@media(max-width:768px){
+  nav{display:none;}
+  .hdr-end .user-pill,.hdr-end .btn-logout{display:none;}
+  .burger{display:flex;}
+  .hero{padding:2.5rem 0 3.5rem;min-height:auto;}
+  .hero-actions{flex-direction:column;align-items:flex-start;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .trust-row{gap:0.7rem 1.25rem;justify-content:flex-start;}
+  .stats-grid{grid-template-columns:1fr;}
+  .stat-cell:not(:last-child)::after{right:20%;left:20%;top:auto;bottom:0;width:auto;height:1px;}
+  .svc-grid{grid-template-columns:1fr;}
+  .clink-grid{grid-template-columns:1fr;}
+  .frow{flex-direction:column;}
+  .booking-card{padding:1.5rem;}
+  .radio-set{flex-direction:column;}
+  .radio-opt{min-width:100%;}
+  .cta-btns{flex-direction:column;align-items:center;}
+  .cta-btns .btn{width:100%;max-width:300px;justify-content:center;}
+  .footer-grid{grid-template-columns:1fr;gap:2rem;}
+  .page-banner{padding:3rem 0 2.5rem;}
+  .conf-card,.pay-card{margin:1.5rem auto;}
+}
+@media(max-width:480px){
+  .container{padding:0 1rem;}
+  .lgn-card{margin:1rem;}
+  .brand{font-size:1rem;}
+  .hero h1{font-size:1.85rem;}
+  .stat-num{font-size:2.4rem;}
+  .section{padding:3.5rem 0;}
+  .booking-card{padding:1.25rem;}
+  .hdr-end{gap:0.4rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════
+     LOGIN SCREEN
+════════════════════════════════ -->
+<div id="login-screen">
+  <div class="lgn-dots"></div>
+  <div class="lgn-glow1"></div>
+  <div class="lgn-glow2"></div>
+
+  <div class="lgn-card">
+    <div class="lgn-brand">
+      <span class="ms ms-fill">local_shipping</span>
+      New Gamage <em>Transport</em>
+    </div>
+
+    <h2 class="lgn-title">Welcome back</h2>
+    <p class="lgn-sub">// secure portal access</p>
+
+    <div class="lgn-err" id="lgn-err">
+      <span class="ms ms-sm">error</span>Invalid username or password.
+    </div>
+
+    <div class="fgroup">
+      <label class="flbl" for="l-user">Username</label>
+      <div class="fwrap">
+        <input class="finput" type="text" id="l-user" placeholder="Enter your username" autocomplete="username">
+        <span class="ms ms-sm ficon">person</span>
+      </div>
+    </div>
+
+    <div class="fgroup">
+      <label class="flbl" for="l-pass">Password</label>
+      <div class="fwrap">
+        <input class="finput" type="password" id="l-pass" placeholder="••••••••" autocomplete="current-password">
+        <span class="ms ms-sm ficon" id="pw-tog" style="cursor:pointer;">visibility</span>
+      </div>
+    </div>
+
+    <button class="btn btn-primary btn-full" onclick="doLogin()" style="margin-top:0.5rem;">
+      <span class="ms ms-sm">login</span> Sign In
+    </button>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     APP
+════════════════════════════════ -->
+<div id="app">
+
+  <header id="hdr">
+    <div class="container navbar">
+      <div class="brand" onclick="showPage('home')">
+        <span class="ms ms-fill">local_shipping</span>
+        New Gamage <em>Transport</em>
+      </div>
+      <nav>
+        <ul class="nav-list">
+          <li><a data-page="home"     onclick="showPage('home')"     class="active">Home</a></li>
+          <li><a data-page="about"    onclick="showPage('about')">About</a></li>
+          <li><a data-page="services" onclick="showPage('services')">Services</a></li>
+          <li><a data-page="contact"  onclick="showPage('contact')">Contact</a></li>
+          <li><a data-page="booking"  onclick="showPage('booking')" class="nav-cta">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="hdr-end">
+        <div class="user-pill"><span class="ms">account_circle</span><span id="hdr-user">User</span></div>
+        <button class="btn-logout" onclick="doLogout()"><span class="ms ms-sm">logout</span>Logout</button>
+        <button class="burger" id="burg"><span class="ms">menu</span></button>
+      </div>
+    </div>
+
+    <div class="drawer" id="drawer">
+      <a data-page="home"     onclick="showPage('home')"><span class="ms ms-sm">home</span>Home</a>
+      <a data-page="about"    onclick="showPage('about')"><span class="ms ms-sm">info</span>About Us</a>
+      <a data-page="services" onclick="showPage('services')"><span class="ms ms-sm">inventory_2</span>Services</a>
+      <a data-page="contact"  onclick="showPage('contact')"><span class="ms ms-sm">call</span>Contact</a>
+      <a data-page="booking"  onclick="showPage('booking')" class="d-cta"><span class="ms ms-sm">edit_calendar</span>Book Now</a>
+      <div class="drawer-foot">
+        <div class="drawer-who"><span class="ms">account_circle</span><span id="drawer-user">User</span></div>
+        <button class="d-logout" onclick="doLogout()"><span class="ms ms-sm">logout</span>Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════ HOME ════ -->
+  <div class="page active" id="page-home">
+    <section class="hero">
+      <div class="hero-dots"></div>
+      <div class="hero-orb hero-orb1"></div>
+      <div class="hero-orb hero-orb2"></div>
+      <div class="container">
+        <div class="hero-inner">
+          <div>
+            <div class="hero-kicker"><span class="dot"></span>Sri Lanka's Trusted Container Logistics</div>
+            <h1>Move Your Cargo<br>with <em>Confidence</em></h1>
+            <p class="hero-sub">Connecting Colombo Port to every corner of Sri Lanka. Safe, on-time, and professionally managed container transport for businesses of all sizes.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">send</span>Get a Free Quote</button>
+              <a href="tel:+94772699301" class="btn btn-ghost"><span class="ms ms-sm">call</span>+94 77 269 9301</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=900&q=80" alt="Container logistics" loading="lazy">
+            </div>
+            <div class="hfloat hf1">
+              <div class="hfi"><span class="ms">route</span></div>
+              <div><strong>10,000+</strong><small>Deliveries Completed</small></div>
+            </div>
+            <div class="hfloat hf2">
+              <strong>15+ yrs</strong><small>Experience</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust">
+      <div class="container">
+        <div class="trust-row">
+          <div class="trust-item"><span class="ms">verified_user</span>Fully Insured</div>
+          <div class="trust-item"><span class="ms">schedule</span>24/7 Operations</div>
+          <div class="trust-item"><span class="ms">map</span>Island-wide Coverage</div>
+          <div class="trust-item"><span class="ms">handshake</span>Industry Partners</div>
+          <div class="trust-item"><span class="ms">workspace_premium</span>10+ Years Experience</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" style="background:var(--bg);">
+      <div class="container">
+        <div class="stats-wrap reveal">
+          <div class="stats-grid">
+            <div class="stat-cell"><span class="stat-tag">Deliveries Completed</span><span class="stat-num" data-count="10000">0</span><span class="stat-sub">Successful Trips</span></div>
+            <div class="stat-cell"><span class="stat-tag">Clients Served</span><span class="stat-num" data-count="500">0</span><span class="stat-sub">Happy Clients</span></div>
+            <div class="stat-cell"><span class="stat-tag">Driver Experience</span><span class="stat-num" data-text="15+">—</span><span class="stat-sub">Years of Expertise</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+      <div class="container">
+        <div class="sec-head reveal"><div class="eyebrow">What We Offer</div><h2>Comprehensive Logistics Solutions</h2><p>From Colombo Port to the far corners of Sri Lanka — we have the fleet, expertise, and commitment to keep your supply chain moving.</p></div>
+        <div class="svc-grid">
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">anchor</span></div><h3>Port Container Transport</h3><p>Specialists in Colombo Port import and export. We handle all documentation for smooth, compliant port operations.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">factory</span></div><h3>Factory &amp; Industrial Logistics</h3><p>Scheduled transport connecting factory floors to ports and markets. Raw materials in, finished goods out — on time.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">warehouse</span></div><h3>Warehouse Distribution</h3><p>High-volume stock transfers between warehouses and distribution centres, handled efficiently and reliably.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">inventory_2</span></div><h3>LCL Shipments</h3><p>Cost-effective solutions for smaller shipments. We consolidate cargo so small businesses receive the same quality.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">location_on</span></div><h3>Island-wide Delivery</h3><p>Colombo to Kandy, Galle, Jaffna and beyond. All major cities and industrial zones across Sri Lanka covered.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">security</span></div><h3>Cargo Insurance</h3><p>Optional goods-in-transit coverage for valuable shipments — peace of mind on every single delivery.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--bg);">
+      <div class="container two-col">
+        <div class="img-wrap reveal">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=800&q=80" alt="NGT truck highway" loading="lazy">
+          <div class="img-badge"><strong>#1</strong><small>Trusted Partner</small></div>
+        </div>
+        <div class="reveal">
+          <div class="eyebrow">Why Choose Us</div>
+          <h2>Logistics You Can Actually Count On</h2>
+          <p class="rich-text">Founded in 2015, New Gamage Transport has grown from a single lorry into one of Sri Lanka's most reliable container logistics companies — serving businesses of every scale.</p>
+          <ul class="checklist">
+            <li><span class="ms ms-fill">check_circle</span><span><strong>Island-wide Coverage</strong> — All major industrial zones and every province.</span></li>
+            <li><span class="ms ms-fill">check_circle</span><span><strong>24/7 Availability</strong> — Our coordinators work round the clock for you.</span></li>
+            <li><span class="ms ms-fill">check_circle</span><span><strong>Professional Drivers</strong> — Rigorously safety-certified and experienced.</span></li>
+            <li><span class="ms ms-fill">check_circle</span><span><strong>Competitive Rates</strong> — Best value, no hidden fees.</span></li>
+            <li><span class="ms ms-fill">check_circle</span><span><strong>On-time Guarantee</strong> — Your schedule is always our priority.</span></li>
+          </ul>
+          <button class="btn btn-outline" onclick="showPage('about')">Learn More <span class="ms ms-sm">arrow_forward</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-dark">
+      <div class="cta-glow"></div>
+      <div class="container cta-inner">
+        <div class="eyebrow" style="border-color:rgba(200,71,48,0.35);color:rgba(200,71,48,0.9);">Ready to Get Started?</div>
+        <h2>Move Your Cargo Today</h2>
+        <p>Get a personalised quote in minutes. Our team is standing by to help.</p>
+        <div class="cta-btns">
+          <button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">edit_calendar</span>Book Online</button>
+          <a href="tel:+94772699301" class="btn btn-ghost"><span class="ms ms-sm">call</span>Call Now</a>
+          <a href="https://wa.me/94775899301" target="_blank" class="btn btn-wa"><span class="ms ms-sm">chat</span>WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-grid">
+        <div><div class="footer-brand" onclick="showPage('home')"><span class="ms ms-fill">local_shipping</span>New Gamage <em>Transport</em></div><p class="foot-desc">Your trusted partner in container logistics for over a decade. Delivering excellence, reliability and precision across Sri Lanka.</p><div class="foot-socials"><a href="https://wa.me/94775899301" target="_blank" title="WhatsApp">W</a><a href="https://www.facebook.com/profile.php?id=61587863866515" target="_blank" title="Facebook">f</a></div></div>
+        <div><div class="foot-col-ttl">Navigation</div><ul class="foot-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About Us</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('booking')">Book Online</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div>
+        <div><div class="foot-col-ttl">Contact</div><ul class="foot-contacts"><li><span class="ms">location_on</span><a href="https://www.google.com/maps/search/?api=1&query=Dippitigoda+Rd+Wattala" target="_blank">No 303/2, Dippitigoda Rd, Wattala</a></li><li><span class="ms">call</span><a href="tel:+94772699301">+94 77 269 9301</a></li><li><span class="ms">mail</span><a href="mailto:wgwkumara74@gmail.com">wgwkumara74@gmail.com</a></li></ul></div>
+      </div>
+      <div class="container copyright"><p>&copy; 2026 NEW GAMAGE TRANSPORT &nbsp;·&nbsp; ALL RIGHTS RESERVED</p></div>
+    </footer>
+  </div>
+
+  <!-- ════ ABOUT ════ -->
+  <div class="page" id="page-about">
+    <div class="page-banner"><div class="container"><div class="eyebrow">Our Story</div><h1>About New Gamage Transport</h1><p>Reliable. Experienced. Committed to Excellence.</p></div></div>
+    <section class="section" style="background:var(--bg);">
+      <div class="container two-col">
+        <div class="img-wrap reveal"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80" alt="Container yard" loading="lazy"><div class="img-badge"><strong>2015</strong><small>Est. Year</small></div></div>
+        <div class="reveal">
+          <div class="eyebrow">Our Journey</div>
+          <h2>From One Lorry to Sri Lanka's Leading Logistics Partner</h2>
+          <p class="rich-text">Founded in 2015, New Gamage Transport started with a single lorry and a vision to provide dependable transport services to local businesses. Over the years, we have grown into one of Sri Lanka's leading container transport providers.</p>
+          <p class="rich-text">Our success is built on a foundation of trust. We understand the critical role logistics plays in your business, and we are dedicated to ensuring your cargo arrives on time, every time.</p>
+          <div class="quote-block"><p>"To deliver superior transport solutions that empower businesses to grow, by combining reliable service with modern logistics management."</p></div>
+          <button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">send</span>Get a Quote</button>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+      <div class="container">
+        <div class="sec-head reveal"><div class="eyebrow">Our Standards</div><h2>The Values We Live By</h2><p>Every lorry on the road carries our reputation. Here's what you can always expect.</p></div>
+        <div class="svc-grid">
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">person_check</span></div><h3>Professional Drivers</h3><p>Rigorously trained in safety protocols and defensive driving. They are the backbone of our reliable service.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">alarm</span></div><h3>Timely Delivery</h3><p>Our logistics coordinators work around the clock to ensure schedules are met without compromise, every time.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">health_and_safety</span></div><h3>Safety First</h3><p>From loading to unloading, we strictly adhere to safety standards to protect both cargo and our team.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="cta-dark"><div class="cta-glow"></div><div class="container cta-inner"><h2>Ready to Work Together?</h2><p>Book a transport or request a personalised quotation today.</p><div class="cta-btns"><button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">edit_calendar</span>Book Online</button><button class="btn btn-ghost" onclick="showPage('contact')"><span class="ms ms-sm">call</span>Contact Us</button></div></div></section>
+    <footer><div class="container footer-grid"><div><div class="footer-brand" onclick="showPage('home')"><span class="ms ms-fill">local_shipping</span>New Gamage <em>Transport</em></div><p class="foot-desc">Your trusted partner in container logistics.</p></div><div><div class="foot-col-ttl">Navigation</div><ul class="foot-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About Us</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('booking')">Book Online</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div><div><div class="foot-col-ttl">Contact</div><ul class="foot-contacts"><li><span class="ms">call</span><a href="tel:+94772699301">+94 77 269 9301</a></li><li><span class="ms">mail</span><a href="mailto:wgwkumara74@gmail.com">wgwkumara74@gmail.com</a></li></ul></div></div><div class="container copyright"><p>&copy; 2026 NEW GAMAGE TRANSPORT &nbsp;·&nbsp; ALL RIGHTS RESERVED</p></div></footer>
+  </div>
+
+  <!-- ════ SERVICES ════ -->
+  <div class="page" id="page-services">
+    <div class="page-banner"><div class="container"><div class="eyebrow">What We Do</div><h1>Our Transport Services</h1><p>Comprehensive Logistics Solutions for Sri Lankan Businesses</p></div></div>
+    <section class="section" style="background:var(--bg);">
+      <div class="container">
+        <div class="sec-head reveal"><div class="eyebrow">Full Range</div><h2>Everything Your Cargo Needs</h2><p>Whether you're moving one container or managing a full supply chain, we have the right solution.</p></div>
+        <div class="svc-grid">
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">anchor</span></div><h3>Port Container Transport</h3><p>Specialists in Colombo Port import/export logistics. We handle all documentation and ensure smooth port entry and exit.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">factory</span></div><h3>Factory &amp; Industrial Logistics</h3><p>Scheduled pick-ups and deliveries connecting factory production lines to ports and markets island-wide.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">warehouse</span></div><h3>Warehouse Transfer</h3><p>Efficient, high-volume stock transfers between warehouses and distribution centres across the country.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">inventory_2</span></div><h3>LCL — Less than Container Load</h3><p>Cargo consolidation services offering cost-effective transport solutions for smaller businesses.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">location_on</span></div><h3>Island-wide Delivery</h3><p>Colombo to Kandy, Galle, Jaffna and beyond — all major cities and industrial zones covered.</p></div>
+          <div class="svc-card reveal"><div class="svc-icon"><span class="ms ms-lg">security</span></div><h3>Cargo Insurance</h3><p>Goods-in-transit insurance for valuable cargo upon request — peace of mind on every delivery.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+      <div class="container"><div class="stats-wrap reveal"><div class="stats-grid"><div class="stat-cell"><span class="stat-tag">Trips Completed</span><span class="stat-num" data-count="10000">0</span><span class="stat-sub">Successful Trips</span></div><div class="stat-cell"><span class="stat-tag">Partner Scale</span><span class="stat-num" data-text="Giants">—</span><span class="stat-sub">Industry Partners</span></div><div class="stat-cell"><span class="stat-tag">Driver Experience</span><span class="stat-num" data-text="15+">—</span><span class="stat-sub">Years of Expertise</span></div></div></div></div>
+    </section>
+    <section class="cta-dark"><div class="cta-glow"></div><div class="container cta-inner"><h2>Ready to Move Your Cargo?</h2><p>Get a personalised quotation or book your transport immediately.</p><div class="cta-btns"><button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">edit_calendar</span>Book Online</button><a href="tel:+94772699301" class="btn btn-ghost"><span class="ms ms-sm">call</span>Call Now</a><a href="https://wa.me/94775899301" target="_blank" class="btn btn-wa"><span class="ms ms-sm">chat</span>WhatsApp</a></div></div></section>
+    <footer><div class="container footer-grid"><div><div class="footer-brand" onclick="showPage('home')"><span class="ms ms-fill">local_shipping</span>New Gamage <em>Transport</em></div><p class="foot-desc">Delivering excellence across Sri Lanka.</p></div><div><div class="foot-col-ttl">Navigation</div><ul class="foot-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('booking')">Book Online</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div><div><div class="foot-col-ttl">Contact</div><ul class="foot-contacts"><li><span class="ms">call</span><a href="tel:+94772699301">+94 77 269 9301</a></li><li><span class="ms">mail</span><a href="mailto:wgwkumara74@gmail.com">wgwkumara74@gmail.com</a></li></ul></div></div><div class="container copyright"><p>&copy; 2026 NEW GAMAGE TRANSPORT &nbsp;·&nbsp; ALL RIGHTS RESERVED</p></div></footer>
+  </div>
+
+  <!-- ════ CONTACT ════ -->
+  <div class="page" id="page-contact">
+    <div class="page-banner"><div class="container"><div class="eyebrow">Get in Touch</div><h1>Contact Us</h1><p>We're here to help. Reach us any way that suits you.</p></div></div>
+    <section class="section" style="background:var(--bg);">
+      <div class="container">
+        <div style="max-width:860px;margin:0 auto;">
+          <div class="reveal" style="margin-bottom:2.5rem;"><div class="eyebrow">Direct Channels</div><h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-family:var(--serif);">Precision in Motion.<br>Reliability in Every Mile.</h2><p style="color:var(--text2);margin-top:0.75rem;font-size:0.95rem;line-height:1.8;">Reach out to <strong>New Gamage Transport</strong> for seamless container logistics — from Colombo Port to every corner of Sri Lanka.</p></div>
+          <div class="clink-grid reveal">
+            <a href="tel:+94772699301" class="clink"><div class="clink-ico bg-coral"><span class="ms">call</span></div><div><span class="clink-lbl">Call Now</span><span class="clink-val">+94 77 269 9301</span></div></a>
+            <a href="https://wa.me/94775899301" target="_blank" class="clink"><div class="clink-ico bg-wa"><span class="ms">chat</span></div><div><span class="clink-lbl">WhatsApp</span><span class="clink-val">Chat with Us</span></div></a>
+            <a href="https://www.facebook.com/profile.php?id=61587863866515" target="_blank" class="clink"><div class="clink-ico bg-fb"><span class="ms">share</span></div><div><span class="clink-lbl">Facebook</span><span class="clink-val">Follow Updates</span></div></a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Dippitigoda+Rd+Wattala" target="_blank" class="clink"><div class="clink-ico bg-map"><span class="ms">location_on</span></div><div><span class="clink-lbl">Visit Office</span><span class="clink-val">Wattala, Sri Lanka</span></div></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--bg2);border-top:1px solid var(--border);">
+      <div class="container two-col">
+        <div class="reveal"><div class="eyebrow">Established 2015</div><h2>A Decade of Logistics Excellence</h2><p class="rich-text">We are one of Sri Lanka's most trusted container transportation companies, specialising in safe, timely, and efficient container hauling. With a fleet of well-maintained lorries and experienced drivers, we ensure secure delivery from ports to warehouses.</p><p class="rich-text">We combine 15+ years of driver experience with modern coordination systems to ensure your cargo arrives on time, every time.</p><button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">edit_calendar</span>Book a Transport</button></div>
+        <div class="img-wrap reveal" style="aspect-ratio:4/3;"><img src="https://images.unsplash.com/photo-1494412651409-8963ce7935a7?w=800&q=80" alt="Warehouse operations" loading="lazy"><div class="img-badge" style="right:auto;left:-1.25rem;"><strong>10k+</strong><small>Deliveries</small></div></div>
+      </div>
+    </section>
+    <footer><div class="container footer-grid"><div><div class="footer-brand" onclick="showPage('home')"><span class="ms ms-fill">local_shipping</span>New Gamage <em>Transport</em></div><p class="foot-desc">Your Cargo, Our Priority.</p></div><div><div class="foot-col-ttl">Navigation</div><ul class="foot-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('about')">About</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('booking')">Book Online</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div><div><div class="foot-col-ttl">Contact</div><ul class="foot-contacts"><li><span class="ms">location_on</span><a href="https://www.google.com/maps/search/?api=1&query=Dippitigoda+Rd+Wattala" target="_blank">No 303/2, Dippitigoda Rd, Wattala</a></li><li><span class="ms">call</span><a href="tel:+94772699301">+94 77 269 9301</a></li><li><span class="ms">mail</span><a href="mailto:wgwkumara74@gmail.com">wgwkumara74@gmail.com</a></li></ul></div></div><div class="container copyright"><p>&copy; 2026 NEW GAMAGE TRANSPORT &nbsp;·&nbsp; ALL RIGHTS RESERVED</p></div></footer>
+  </div>
+
+  <!-- ════ BOOKING ════ -->
+  <div class="page" id="page-booking">
+    <div class="page-banner"><div class="container"><div class="eyebrow">Quick &amp; Easy</div><h1>Book Your Transport</h1><p>Fill in the form and our team will take it from there.</p></div></div>
+    <section class="section" style="background:var(--bg);">
+      <div class="container">
+        <form class="booking-card reveal" id="bk-form" onsubmit="handleBooking(event)">
+          <div class="fsec-lbl">Transport Details</div>
+          <div class="fgroup"><label class="flbl">Pickup Location</label><input type="text" id="b-pu" class="finput" placeholder="E.g., Colombo Port, Pettah Warehouse..." required></div>
+          <div class="fgroup"><label class="flbl">Delivery Location</label><input type="text" id="b-dl" class="finput" placeholder="E.g., Kandy Industrial Park..." required></div>
+          <div class="frow">
+            <div class="fgroup"><label class="flbl">Container Size</label><select id="b-sz" class="finput" required><option value="">Select size</option><option value="20ft Standard">20ft Standard</option><option value="40ft Standard">40ft Standard</option><option value="40ft High Cube">40ft High Cube</option><option value="LCL — Less than Container Load">LCL — Less than Container Load</option></select></div>
+            <div class="fgroup"><label class="flbl">Preferred Date</label><input type="date" id="b-dt" class="finput" required></div>
+          </div>
+          <div class="fgroup"><label class="flbl">Additional Instructions <span style="text-transform:none;font-size:0.75em;">(optional)</span></label><textarea id="b-mg" class="finput" rows="3" style="resize:vertical;" placeholder="Any specific requirements regarding access, timing, or special cargo..."></textarea></div>
+          <div class="fsec-lbl">Contact Information</div>
+          <div class="frow">
+            <div class="fgroup"><label class="flbl">Full Name / Company</label><input type="text" id="b-nm" class="finput" required></div>
+            <div class="fgroup"><label class="flbl">Phone Number</label><input type="tel" id="b-ph" class="finput" placeholder="+94 7..." required></div>
+          </div>
+          <div class="fgroup"><label class="flbl">Email Address</label><input type="email" id="b-em" class="finput" required></div>
+          <div class="fsec-lbl">Booking Type</div>
+          <div class="fgroup">
+            <label class="flbl" style="margin-bottom:10px;">What would you like to do?</label>
+            <div class="radio-set">
+              <label class="radio-opt"><input type="radio" name="bk-act" value="quote" checked onchange="togglePay(false)"><span class="ms ms-sm">description</span>Request a Quotation</label>
+              <label class="radio-opt"><input type="radio" name="bk-act" value="book" onchange="togglePay(true)"><span class="ms ms-sm">check_circle</span>Confirm Booking Now</label>
+            </div>
+          </div>
+          <div id="pay-block">
+            <div class="fgroup"><label class="flbl">Payment Method</label><select id="b-py" class="finput"><option value="bank">Bank Transfer</option><option value="card">Credit / Debit Card (Online)</option></select></div>
+            <p style="font-size:0.79rem;color:var(--text3);display:flex;align-items:center;gap:6px;"><span class="ms ms-sm">lock</span>Secure payment — bank details or card gateway provided on the next step.</p>
+          </div>
+          <div style="text-align:center;margin-top:2.5rem;">
+            <button type="submit" class="btn btn-primary" style="padding:14px 42px;font-size:0.95rem;"><span class="ms ms-sm">send</span><span id="sub-lbl">Submit Request</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <footer><div class="container footer-grid"><div><div class="footer-brand" onclick="showPage('home')"><span class="ms ms-fill">local_shipping</span>New Gamage <em>Transport</em></div><p class="foot-desc">Delivering excellence across Sri Lanka.</p></div><div><div class="foot-col-ttl">Navigation</div><ul class="foot-links"><li><a onclick="showPage('home')">Home</a></li><li><a onclick="showPage('services')">Services</a></li><li><a onclick="showPage('contact')">Contact</a></li></ul></div><div><div class="foot-col-ttl">Contact</div><ul class="foot-contacts"><li><span class="ms">call</span><a href="tel:+94772699301">+94 77 269 9301</a></li><li><span class="ms">mail</span><a href="mailto:wgwkumara74@gmail.com">wgwkumara74@gmail.com</a></li></ul></div></div><div class="container copyright"><p>&copy; 2026 NEW GAMAGE TRANSPORT &nbsp;·&nbsp; ALL RIGHTS RESERVED</p></div></footer>
+  </div>
+
+  <!-- ════ PAYMENT ════ -->
+  <div class="page" id="page-payment">
+    <div class="page-banner"><div class="container"><div class="eyebrow">Secure Payment</div><h1>Confirm Payment</h1><p>Your booking is almost confirmed — complete your deposit below.</p></div></div>
+    <section class="section" style="background:var(--bg);">
+      <div class="container">
+        <div class="pay-card reveal">
+          <h2><span class="ms ms-sm" style="color:var(--coral);">lock</span> Confirm Payment</h2>
+          <div class="pay-summary">
+            <p><span style="color:var(--coral);">Customer</span> — <span id="pay-nm">—</span></p>
+            <p><span style="color:var(--coral);">Service</span> — <span id="pay-sv">—</span></p>
+            <p><span style="color:var(--coral);">Date</span> — <span id="pay-dt">—</span></p>
+            <p class="pay-total"><span class="ms ms-sm">receipt_long</span>Advance Deposit: LKR 10,000.00</p>
+          </div>
+          <div style="display:flex;gap:0.75rem;align-items:center;margin-bottom:1.25rem;"><span style="font-size:0.82rem;color:var(--text3);font-family:var(--mono);">Accepted: Visa · Mastercard · Amex</span></div>
+          <form onsubmit="doPayment(event)">
+            <div class="fgroup"><label class="flbl">Card Number</label><input type="text" class="finput" placeholder="0000  0000  0000  0000" maxlength="19" required></div>
+            <div class="frow"><div class="fgroup"><label class="flbl">Expiry</label><input type="text" class="finput" placeholder="MM/YY" maxlength="5" required></div><div class="fgroup"><label class="flbl">CVV</label><input type="text" class="finput" placeholder="123" maxlength="3" required></div></div>
+            <div class="fgroup"><label class="flbl">Cardholder Name</label><input type="text" class="finput" placeholder="Name on card" required></div>
+            <button type="submit" class="btn btn-primary btn-full" style="margin-top:0.75rem;" id="pay-btn"><span class="ms ms-sm">lock</span>Pay LKR 10,000 Now</button>
+            <p style="text-align:center;margin-top:1rem;"><button type="button" class="btn btn-outline" onclick="showPage('booking')" style="padding:8px 18px;font-size:0.82rem;">Cancel</button></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ════ CONFIRMATION ════ -->
+  <div class="page" id="page-confirmation">
+    <section class="section" style="background:var(--bg);min-height:80svh;display:flex;align-items:center;">
+      <div class="container">
+        <div class="conf-card reveal">
+          <span class="ms ms-fill conf-ico">check_circle</span>
+          <h1 id="conf-h">Booking Confirmed!</h1>
+          <p id="conf-p">Thank you. We will be in touch shortly.</p>
+          <div class="conf-detail" id="conf-d"></div>
+          <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;">
+            <button class="btn btn-outline" onclick="showPage('home')"><span class="ms ms-sm">home</span>Return Home</button>
+            <button class="btn btn-primary" onclick="showPage('booking')"><span class="ms ms-sm">add</span>New Booking</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</div><!-- /app -->
+
+<script>
+/* ════ AUTH ════ */
+const USERS = {
+  admin:   { pw:'ngt2026',   name:'Administrator' },
+  manager: { pw:'logistics', name:'Operations Manager' },
+  staff:   { pw:'staff123',  name:'Staff Member' }
+};
+let bkData = {};
+
+function doLogin() {
+  const u = (document.getElementById('l-user').value||'').trim().toLowerCase();
+  const p = document.getElementById('l-pass').value||'';
+  const err = document.getElementById('lgn-err');
+  if (USERS[u] && USERS[u].pw === p) {
+    err.classList.remove('show');
+    const ls = document.getElementById('login-screen');
+    ls.classList.add('out');
+    setTimeout(() => {
+      ls.style.display = 'none';
+      const app = document.getElementById('app');
+      app.style.display = 'block';
+      document.getElementById('hdr-user').textContent = USERS[u].name;
+      document.getElementById('drawer-user').textContent = USERS[u].name;
+      const d = document.getElementById('b-dt');
+      if (d) d.min = new Date().toISOString().split('T')[0];
+      showPage('home');
+    }, 460);
+  } else {
+    err.classList.add('show');
+    document.getElementById('l-pass').value = '';
+    document.getElementById('l-pass').focus();
+  }
+}
+
+['l-user','l-pass'].forEach(id => {
+  document.getElementById(id).addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
+});
+
+document.getElementById('pw-tog').addEventListener('click', function() {
+  const i = document.getElementById('l-pass');
+  const show = i.type === 'password';
+  i.type = show ? 'text' : 'password';
+  this.textContent = show ? 'visibility_off' : 'visibility';
+});
+
+function doLogout() {
+  document.getElementById('app').style.display = 'none';
+  const ls = document.getElementById('login-screen');
+  ls.style.display = 'flex'; ls.classList.remove('out');
+  document.getElementById('l-user').value = '';
+  document.getElementById('l-pass').value = '';
+  document.getElementById('lgn-err').classList.remove('show');
+  closeDrawer();
+  setTimeout(() => document.getElementById('l-user').focus(), 80);
+}
+
+/* ════ NAVIGATION ════ */
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const pg = document.getElementById('page-' + name);
+  if (pg) { pg.classList.add('active'); window.scrollTo({ top:0, behavior:'smooth' }); }
+  document.querySelectorAll('[data-page]').forEach(a => {
+    a.classList.toggle('active', a.getAttribute('data-page') === name);
+  });
+  closeDrawer();
+  setTimeout(() => { triggerReveal(); triggerCounters(); }, 100);
+  if (name === 'payment') fillPay();
+}
+
+/* Burger */
+document.getElementById('burg').addEventListener('click', e => {
+  e.stopPropagation();
+  document.getElementById('drawer').classList.toggle('open');
+});
+function closeDrawer() { document.getElementById('drawer').classList.remove('open'); }
+document.addEventListener('click', e => {
+  const dr = document.getElementById('drawer'), bg = document.getElementById('burg');
+  if (!dr.contains(e.target) && !bg.contains(e.target)) closeDrawer();
+});
+
+/* Header shadow */
+window.addEventListener('scroll', () => {
+  document.getElementById('hdr').style.boxShadow = window.scrollY > 28 ? '0 2px 20px rgba(17,24,32,0.09)' : 'none';
+}, { passive:true });
+
+/* ════ SCROLL REVEAL ════ */
+const rObs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 60);
+      rObs.unobserve(e.target);
+    }
+  });
+}, { threshold:0.1, rootMargin:'0px 0px -35px 0px' });
+
+function triggerReveal() {
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => rObs.observe(el));
+}
+
+/* ════ COUNTERS ════ */
+const counted = new Set();
+function triggerCounters() {
+  document.querySelectorAll('[data-count]').forEach(el => {
+    if (counted.has(el)) return; counted.add(el);
+    const target = +el.getAttribute('data-count');
+    let cur = 0; const step = target / (1600 / 16);
+    const tick = () => {
+      cur = Math.min(cur + step, target);
+      const v = Math.floor(cur);
+      el.textContent = v >= 1000 ? v.toLocaleString() + '+' : v + '+';
+      if (cur < target) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+  document.querySelectorAll('[data-text]').forEach(el => { el.textContent = el.getAttribute('data-text'); });
+}
+
+/* ════ BOOKING ════ */
+function togglePay(show) {
+  document.getElementById('pay-block').style.display = show ? 'block' : 'none';
+  document.getElementById('sub-lbl').textContent = show ? 'Proceed to Payment' : 'Submit Request';
+}
+
+function handleBooking(e) {
+  e.preventDefault();
+  const act = document.querySelector('input[name="bk-act"]:checked').value;
+  const pay = document.getElementById('b-py').value;
+  bkData = {
+    id: 'NGT-' + Math.floor(Math.random() * 90000 + 10000),
+    pickup:   document.getElementById('b-pu').value,
+    delivery: document.getElementById('b-dl').value,
+    size:     document.getElementById('b-sz').value,
+    date:     document.getElementById('b-dt').value,
+    name:     document.getElementById('b-nm').value,
+    email:    document.getElementById('b-em').value,
+    act, pay
+  };
+  if (act === 'book' && pay === 'card') { showPage('payment'); }
+  else { buildConf(false); showPage('confirmation'); }
+}
+
+function fillPay() {
+  if (!bkData.name) return;
+  document.getElementById('pay-nm').textContent = bkData.name;
+  document.getElementById('pay-sv').textContent = bkData.size + ' · ' + bkData.pickup + ' → ' + bkData.delivery;
+  document.getElementById('pay-dt').textContent = bkData.date;
+}
+
+function doPayment(e) {
+  e.preventDefault();
+  const btn = document.getElementById('pay-btn');
+  btn.innerHTML = '<span class="ms ms-sm">hourglass_top</span>Processing…';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.innerHTML = '<span class="ms ms-sm">lock</span>Pay LKR 10,000 Now';
+    btn.disabled = false;
+    buildConf(true); showPage('confirmation');
+  }, 2200);
+}
+
+function buildConf(paid) {
+  const isQ = bkData.act === 'quote';
+  const isB = bkData.act === 'book' && bkData.pay === 'bank';
+  let h, m;
+  if (isQ) { h = 'Quotation Request Received'; m = 'Thank you for your inquiry. Our team will send a detailed quotation within 24 hours.'; }
+  else if (isB) { h = 'Booking Request Received'; m = `Please complete a bank transfer to confirm:\n\nBank of Ceylon — Peliyagoda Branch\nAcc No: 1234567890\nRef: ${bkData.id}\n\nWhatsApp your slip to +94 77 269 9301.`; }
+  else { h = 'Payment Successful — Booking Confirmed'; m = `Your payment has been processed and booking confirmed. A confirmation has been sent to ${bkData.email}.`; }
+  document.getElementById('conf-h').textContent = h;
+  document.getElementById('conf-p').textContent = m;
+  document.getElementById('conf-d').innerHTML = `<p><span>Booking ID</span> — #${bkData.id}</p><p><span>Customer</span> — ${bkData.name}</p><p><span>Container</span> — ${bkData.size}</p><p><span>Pickup</span> — ${bkData.pickup}</p><p><span>Delivery</span> — ${bkData.delivery}</p><p><span>Date</span> — ${bkData.date}</p>`;
+}
+</script>
+</body>
+</html>
